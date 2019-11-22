@@ -1,4 +1,4 @@
-#Primeiro Projeto de Render Baseado em Física
+# Primeiro Projeto de Render Baseado em Física
 
 ## Alunos: Gustavo Menezes Henriques, Ítalo Nicácio dos Santos Gomes de Figueiredo
 
@@ -16,7 +16,11 @@ A parte que gerou mais dificuldades no trabalho foi a modelagem e a aplicação 
 
 **-Textura utilizada nas cadeiras**
 
+![](http://imageshack.com/a/img923/9083/6k5QcO.jpg)
+
 **-Modelo da Cadeira no Blender**
+
+![](http://imageshack.com/a/img921/4900/uQcT5c.jpg)
 
 ### 3.Resultado
 
