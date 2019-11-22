@@ -10,7 +10,6 @@
 ### 2.Desenvolvimento
 
     O nosso grupo utilizou o renderizador do Blender(Cycles), a cena também foi modelada no Blender e ela consiste em um cinema, onde estão presentes várias cadeiras e a tela com uma imagem qualquer. 
-
    A parte que gerou mais dificuldades no trabalho foi a modelagem e a aplicação de textura dos objetos da cena (as cadeiras principalmente).
 
 **-Textura utilizada nas cadeiras**
