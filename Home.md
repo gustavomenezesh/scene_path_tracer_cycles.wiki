@@ -18,13 +18,18 @@ A parte que gerou mais dificuldades no trabalho foi a modelagem e a aplicação 
 
 ![](http://imageshack.com/a/img923/9083/6k5QcO.jpg)
 
+Figura 1 - Textura da cadeira
+
 **-Modelo da Cadeira no Blender**
 
 ![](http://imageshack.com/a/img921/4900/uQcT5c.jpg)
 
+Figura 2 - Modelo da cadeira
+
 ### 3.Resultado
 
-Imagem final gerada pelo Cycles:
+![](http://imageshack.com/a/img922/1579/t7SpUV.png)
+Figura 3 - Imagem final gerada pelo blender
 
 ### 4. Conclusão
 
