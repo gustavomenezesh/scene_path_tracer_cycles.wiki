@@ -29,7 +29,7 @@ Figura 2 - Modelo da cadeira
 ### 3.Resultado
 
 ![](http://imageshack.com/a/img922/1579/t7SpUV.png)
-Figura 3 - Imagem final gerada pelo blender
+Figura 3 - Imagem final gerada pelo Cycles
 
 ### 4. Conclusão
 
